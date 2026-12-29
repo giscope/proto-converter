@@ -1,1 +1,2 @@
 tests/** borg-test
+conftest.py borg-test
